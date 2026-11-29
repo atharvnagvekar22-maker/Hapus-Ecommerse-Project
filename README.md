@@ -8,4 +8,4 @@ JavaScript
 Hosting
 Netlify
 GitHub Repository
-https://github.com/atharvnagvekar22-maker/Hapus-Ecommerce-Project
+
